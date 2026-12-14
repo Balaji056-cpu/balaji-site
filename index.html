@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">AlexDev</div>
+      <div class="nav-links">
+        <a href="#about">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-btn" id="themeToggle">Dark Mode</button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Hi, I'm <span>BALAJI</span></h1>
+    <p>Web Developer &amp; Cloud Enthusiast building fast, responsive web applications hosted on Microsoft Azure.</p>
+    <a href="#projects" class="cta-btn">View My Work</a>
+  </section>
+
+  <section id="about">
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+      <span class="skill-tag">HTML5</span>
+      <span class="skill-tag">CSS3</span>
+      <span class="skill-tag">JavaScript (ES6+)</span>
+      <span class="skill-tag">Git &amp; GitHub Actions</span>
+      <span class="skill-tag">Azure Static Web Apps</span>
+      <span class="skill-tag">Azure Functions</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Featured Projects</h2>
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="cloud">Cloud</button>
+    </div>
+
+    <div class="projects-grid">
+      <div class="card" data-category="cloud">
+        <div>
+          <h3>Azure Static Web App</h3>
+          <p>Deployed a responsive portfolio using GitHub Actions CI/CD pipelines on Microsoft Azure.</p>
+        </div>
+        <div><span class="badge">Cloud</span></div>
+      </div>
+
+      <div class="card" data-category="web">
+        <div>
+          <h3>Dynamic Text Generator</h3>
+          <p>Interactive tool allowing users to customize font size, text color, and background color in real time.</p>
+        </div>
+        <div><span class="badge">Web</span></div>
+      </div>
+
+      <div class="card" data-category="cloud">
+        <div>
+          <h3>Serverless API Integration</h3>
+          <p>Connected a static frontend to an Azure Functions backend endpoint for dynamic data fetching.</p>
+        </div>
+        <div><span class="badge">Cloud</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Get In Touch</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit" class="cta-btn">Send Message</button>
+      <p id="form-status"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 AlexDev. Deployed on Azure Static Web Apps.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
